@@ -1,0 +1,75 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import produkty from '../../data/produkty.json';
+
+export function getStaticPaths() {
+  return produkty.map((produkt) => ({
+    params: { id: produkt.id },
+    props: { produkt },
+  }));
+}
+
+const { produkt } = Astro.props;
+const stitekModifikator = produkt.stitek === 'NOVINKA' ? 'product-card__badge--new' : 'product-card__badge--limit';
+---
+
+<Layout title={produkt.nazev}>
+  <div style="margin-block: var(--space-md);">
+    <a href="/#katalog" class="btn">← Zpět na kolekci</a>
+  </div>
+
+  <article class="product-detail">
+    <!-- Levý sloupec: Hlavní fotka + druhá fotka z hoveru pod ní -->
+    <div class="product-detail__gallery">
+      <img 
+        src={produkt.obrazek} 
+        alt={`${produkt.nazev} – hlavní pohled`} 
+        class="product-detail__image" 
+      />
+      
+      {produkt.obrazekHover && (
+        <figure class="product-detail__secondary">
+          <img 
+            src={produkt.obrazekHover} 
+            alt={`${produkt.nazev} – detail potisku / zadní strana`} 
+            class="product-detail__image" 
+          />
+          <figcaption class="product-detail__caption">Detail / zadní strana</figcaption>
+        </figure>
+      )}
+    </div>
+
+    <!-- Pravý sloupec: Informace, detailní popis a parametry -->
+    <div class="product-detail__info">
+      <span class={`product-card__badge ${stitekModifikator}`}>{produkt.stitek}</span>
+      <h1 class="product-detail__title">{produkt.nazev}</h1>
+      <p class="product-detail__price">{produkt.cena}</p>
+      
+      <!-- Krátký úvodní perex -->
+      <p class="product-detail__lead">{produkt.popis}</p>
+
+      <!-- Detailní popis (pokud v JSONu je) -->
+      {produkt.detailniPopis && (
+        <p class="product-detail__desc">{produkt.detailniPopis}</p>
+      )}
+
+      <!-- Seznam parametrů (pokud v JSONu je) -->
+      {produkt.parametry && (
+        <ul class="product-detail__specs">
+          {produkt.parametry.map((polozka) => (
+            <li>{polozka}</li>
+          ))}
+        </ul>
+      )}
+
+      <a href="/#faq" class="btn btn--primary">Jak vybrat velikost?</a>
+      <img 
+        class="product-detail__prekvapko" 
+        src="/walking-girl.gif" 
+        alt="Animovaná postavička kráčející pod tlačítkem" 
+      />
+    </div>
+    
+  </article>
+  
+</Layout>

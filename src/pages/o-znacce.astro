@@ -1,0 +1,45 @@
+---
+import Layout from '../layouts/Layout.astro';
+import HeroBanner from '../components/HeroBanner.astro';
+import FaqAccordion from '../components/FaqAccordion.astro';
+import faqData from '../data/faq.json';
+---
+
+<Layout title="O značce">
+  <!-- Znovupoužitý HeroBanner s jiným textem přes props -->
+  <HeroBanner 
+    stitek="NÁŠ PŘÍBĚH"
+    nadpis="UMĚNÍ Z ULICE NA TVÝCH ZÁDECH" 
+    podnadpis="POPDROP! vznikl z lásky ke starým komiksům, výrazným barvám a poctivému streetwearu, který vydrží víc než jednu sezónu."
+    tlacitkoText="Prohlédnout drop"
+    tlacitkoOdkaz="/#katalog"
+  />
+
+  <section class="about-grid">
+    <article class="about-card">
+      <span class="about-card__number">01</span>
+      <h2>Těžká 450g bavlna</h2>
+      <p>Žádné tenké hadry, co se po prvním vyprání zkroutí. Šijeme z poctivé vysokogramážní bavlny s boxy střihem.</p>
+    </article>
+
+    <article class="about-card">
+      <span class="about-card__number">02</span>
+      <h2>Ruční sítotisk</h2>
+      <p>Každý komiksový motiv tiskneme vrstvu po vrstvě sytými barvami, které nepopraskají ani po desítkách praní.</p>
+    </article>
+
+    <article class="about-card">
+      <span class="about-card__number">03</span>
+      <h2>Limitované edice</h2>
+      <p>Každý drop vychází v omezeném počtu kusů. Jakmile se vyprodá, dotisk už neděláme.</p>
+    </article>
+  </section>
+
+  <!-- Znovupoužitý akordeon s FAQ i na této stránce -->
+  <section style="padding-block: var(--space-lg);">
+    <h2 style="font-size: var(--text-xl); text-align: center; margin-bottom: var(--space-md);">
+      Časté dotazy k výrobě a dopravě
+    </h2>
+    <FaqAccordion polozky={faqData} />
+  </section>
+</Layout>

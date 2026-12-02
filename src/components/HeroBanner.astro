@@ -1,0 +1,33 @@
+---
+
+interface Props {
+  nadpis: string;
+  podnadpis: string;
+  tlacitkoText: string;
+  tlacitkoOdkaz: string;
+  stitek?: string;
+}
+
+const { nadpis, podnadpis, tlacitkoText, tlacitkoOdkaz, stitek = "NEW DROP 2026" } = Astro.props;
+---
+
+<section class="hero">
+  <div class="hero__content">
+    <span class="hero__badge">{stitek}</span>
+    <h1 class="hero__title">{nadpis}</h1>
+    <p class="hero__subtitle">{podnadpis}</p>
+    <div class="hero__actions">
+      <a href={tlacitkoOdkaz} class="btn btn--primary">{tlacitkoText}</a>
+    </div>
+  </div>
+
+  
+<div class="hero__visual">
+    <img 
+      src="/boom.png" 
+      alt="Oversized mikina BOOM z nové kolekce" 
+      class="hero__image" 
+    />
+    <span class="hero__image-caption">BOOM!</span>
+  </div>
+</section>

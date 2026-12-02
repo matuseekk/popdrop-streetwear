@@ -1,0 +1,27 @@
+---
+const { id, nazev, cena, stitek, popis, obrazek, obrazekHover } = Astro.props;
+---
+
+<div class="product-card-wrapper">
+  <article class="product-card">
+    <div class="product-card__media">
+      <img src={obrazek} alt={nazev} class="product-card__image" />
+      {obrazekHover && (
+        <img
+          src={obrazekHover}
+          alt=""
+          aria-hidden="true"
+          class="product-card__image product-card__image--hover"
+        />
+      )}
+    </div>
+
+    <div class="product-card__content">
+      <span class={`product-card__badge ${stitek}`}>{stitek}</span>
+      <h3 class="product-card__title">{nazev}</h3>
+      <p class="product-card__desc">{popis}</p>
+      <p class="product-card__price">{cena}</p>
+      <a href={`/produkt/${id}`} class="btn btn--primary">Detail kousku</a>
+    </div>
+  </article>
+</div>

@@ -1,11 +1,42 @@
 ---
-import Welcome from '../components/Welcome.astro';
 import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import HeroBanner from '../components/HeroBanner.astro';
+import ProductCard from '../components/ProductCard.astro';
+import produkty from '../data/produkty.json';
+import FaqAccordion from '../components/FaqAccordion.astro';
+import faqData from '../data/faq.json';
 ---
 
-<Layout>
-	<Welcome />
+<Layout title="Úvod">
+  <HeroBanner 
+    nadpis="FRESH POP-ART DROPS" 
+    podnadpis="Limitovaný streetwear, který na ulici prostě nepřehlédneš. Ruční sítotisk na těžké bavlně."
+    tlacitkoText="Prozkoumat kolekci"
+    tlacitkoOdkaz="#katalog"
+  />
+
+  <section id="katalog">
+    <h2>Aktuální kolekce</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--space-md);">
+      {produkty.map((produkt) => (
+        <ProductCard 
+          id={produkt.id}
+          nazev={produkt.nazev}
+          cena={produkt.cena}
+          stitek={produkt.stitek}
+          popis={produkt.popis}
+          obrazek={produkt.obrazek}
+          obrazekHover={produkt.obrazekHover}
+        />
+      ))}
+      
+    </div>
+  </section>
+
+  <section id="faq" style="padding-block: var(--space-xl);">
+    <h2 style="font-size: var(--text-xl); text-align: center; margin-bottom: var(--space-md);">
+      Časté dotazy (FAQ)
+    </h2>
+    <FaqAccordion polozky={faqData} />
+  </section>
 </Layout>

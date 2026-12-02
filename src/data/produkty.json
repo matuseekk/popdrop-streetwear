@@ -1,0 +1,87 @@
+[
+  {
+    "id": "ksiltovka-no-signal",
+    "nazev": "Kšiltovka NO SIGNAL",
+    "cena": "790 Kč",
+    "kategorie": "Čepice",
+    "stitek": "NOVINKA",
+    "popis": "Černá snapback kšiltovka s výraznou výšivkou.",
+    "detailniPopis": "Pevná 6panelová konstrukce z těžkého bavlněného kepru, která drží tvar a nepřijde o něj ani po celodenním nošení. Na čele najdeš plastickou 3D výšivku NO SIGNAL a na boku drobný pop-art odznak. Díky klasickému snapback pásku sedne na každou hlavu.",
+    "parametry": [
+      "100% těžký bavlněný kepr (brushed twill)",
+      "Pevný 6panelový střih s rovným kšiltem",
+      "Plastická 3D výšivka na čele + boční detail",
+      "Nastavitelné plastové zapínání (One Size)"
+    ],
+    "obrazek": "/ksiltovka-no-signal.jpg",
+    "obrazekHover": "/ksiltovka-no-signal-side.jpg"
+  },
+  {
+    "id": "mikina-flame",
+    "nazev": "Mikina flame",
+    "cena": "1 890 Kč",
+    "kategorie": "Mikiny",
+    "stitek": "LIMITKA",
+    "popis": "Mikina s kapucí je po celé ploše zdobena výšivkou červených plamenů.",
+    "detailniPopis": "Výrazný kousek, který rozsvítí každou ulici. Ušili jsme ji z prémiové česané bavlny o gramáži 450 g/m² v uvolněném boxy střihu se spadlými rameny a dvouvrstvou kapucí bez šňůrek. Celoplošná výšivka rudých plamenů je precizně zapracovaná přímo do látky, takže se nikdy neseprá.",
+    "parametry": [
+      "100% těžká česaná bavlna (450 g/m²)",
+      "Boxy / oversized střih se spadlými rameny",
+      "Celoplošná hustá výšivka červených plamenů",
+      "Limitovaná edice – dotisk se nechystá"
+    ],
+    "obrazek": "/mikina-flame.jpg",
+    "obrazekHover": "/mikina-flame-side.jpg"
+  },
+  {
+    "id": "bunda-clash",
+    "nazev": "Bunda CLASH!",
+    "cena": "2 490 Kč",
+    "kategorie": "Bundy",
+    "stitek": "NOVINKA",
+    "popis": "Varsity bunda s velkým komiksovým potiskem na zádech.",
+    "detailniPopis": "Klasická univerzitní silueta přenesená do světa komiksu. Tělo bundy tvoří hřejivá vlněná směs v kombinaci s kontrastními rukávy z odolné eko-kůže a žebrovanými náplety. Záda dominuje velký pop-art motiv CLASH! doplněný vyšívanými nášivkami na hrudi.",
+    "parametry": [
+      "Hřejivé tělo ze směsi vlny + rukávy z matné eko-kůže",
+      "Prošívaná saténová podšívka pro maximální pohodlí",
+      "Velkoformátová komiksová grafika na zádech",
+      "Zapínání na kovové druky a dvě boční kapsy"
+    ],
+    "obrazek": "/bunda-clash.jpg",
+    "obrazekHover": "/bunda-clash-back.jpg"
+  },
+  {
+    "id": "cargo-kalhoty",
+    "nazev": "Cargo kalhoty STATIC",
+    "cena": "1 690 Kč",
+    "kategorie": "Kalhoty",
+    "stitek": "LIMITKA",
+    "popis": "Volné cargo kalhoty s výraznými grafickými detaily.",
+    "detailniPopis": "Široké baggy kalhoty navržené pro volný pohyb po městě i na skatu. Ušili jsme je z pevného bavlněného ripstopu, který odolá oděrkám, a doplnili o šest prostorných kapes s klopami. Na bočních kapsách najdeš kontrastní sítotisk s motivem televizního šumu STATIC.",
+    "parametry": [
+      "100% odolný bavlněný ripstop (340 g/m²)",
+      "Volný baggy střih se stahováním na koncích nohavic",
+      "6 hlubokých kapes s komiksovým potiskem",
+      "Limitovaná série 100 číslovaných kusů"
+    ],
+    "obrazek": "/cargo-kalhoty.jpg",
+    "obrazekHover": "/cargo-kalhoty-back.jpg"
+  },
+  {
+    "id": "kalhoty-black-white",
+    "nazev": "Kalhoty Black & White",
+    "cena": "1 890 Kč",
+    "kategorie": "Kalhoty",
+    "stitek": "NOVINKA",
+    "popis": "Drsné kalhoty z džínoviny ve stylu bílá a černá.",
+    "detailniPopis": "Kontrastní dvoubarevné džíny, které rozdělují siluetu na půl – čistě bílá a sytě černá těžká džínovina sešitá výraznými dvojitými švy. Rovný široký střih (wide-leg) skvěle padne přes objemné tenisky a na zadní kapse nechybí kožený pop-art patch.",
+    "parametry": [
+      "100% těžký bavlněný denim (14 oz)",
+      "Split-color design (polovina černá, polovina bílá)",
+      "Pohodlný wide-leg střih s vysokou odolností",
+      "Kontrastní prošívání a vyšívaný štítek v pase"
+    ],
+    "obrazek": "/kalhoty-black-white.jpg",
+    "obrazekHover": "/kalhoty-black-white-back.jpg"
+  }
+]

@@ -1,0 +1,66 @@
+---
+// Zde si můžeš v budoucnu upravit položky menu na jednom místě
+const navLinks = [
+  { text: 'Kolekce', href: '/#katalog' },
+  { text: 'O značce', href: '/o-znacce' },
+  { text: 'FAQ', href: '/#faq' },
+];
+---
+
+<header class="header">
+  <div class="container header__inner">
+    <!-- Pop-Art Logo -->
+    <a href="/" class="header__logo">
+      POP<span class="header__logo-accent">DROP!</span>
+    </a>
+
+    <!-- Tlačítko pro mobilní menu (viditelné jen na menších displejích) -->
+    <button 
+      type="button" 
+      class="header__toggle" 
+      aria-expanded="false" 
+      aria-controls="main-nav"
+      aria-label="Otevřít hlavní menu"
+    >
+      MENU ☰
+    </button>
+
+    <!-- Hlavní navigace -->
+    <nav id="main-nav" class="header__nav" aria-label="Hlavní navigace">
+      <ul class="header__list">
+        {navLinks.map((link) => (
+          <li>
+            <a href={link.href} class="header__link">{link.text}</a>
+          </li>
+        ))}
+        <li>
+          <a href="/#katalog" class="btn btn--primary header__cta">Nový drop</a>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<script>
+  // Čistý Vanilla JS pro ovládání mobilního menu a aktualizaci ARIA atributů
+  const toggleBtn = document.querySelector('.header__toggle');
+  const nav = document.querySelector('.header__nav');
+
+  if (toggleBtn && nav) {
+    toggleBtn.addEventListener('click', () => {
+      const isExpanded = toggleBtn.getAttribute('aria-expanded') === 'true';
+      toggleBtn.setAttribute('aria-expanded', String(!isExpanded));
+      nav.classList.toggle('header__nav--open');
+      toggleBtn.textContent = isExpanded ? 'MENU ☰' : 'ZAVŘÍT ✕';
+    });
+
+    // Zavře mobilní menu po kliknutí na jakýkoliv odkaz
+    nav.querySelectorAll('a').forEach((link) => {
+      link.addEventListener('click', () => {
+        toggleBtn.setAttribute('aria-expanded', 'false');
+        nav.classList.remove('header__nav--open');
+        toggleBtn.textContent = 'MENU ☰';
+      });
+    });
+  }
+</script>

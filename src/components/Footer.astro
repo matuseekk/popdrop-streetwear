@@ -1,0 +1,46 @@
+---
+const aktualniRok = new Date().getFullYear();
+---
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <!-- 1. sloupec: Značka a manifest -->
+    <div class="footer__brand">
+      <a href="/" class="footer__logo">
+        POP<span class="footer__logo-accent">DROP!</span>
+      </a>
+      <p class="footer__text">
+        Limitovaný streetwear inspirovaný komiksovou estetikou. Ruční sítotisk, těžká bavlna a nula kompromisů.
+      </p>
+    </div>
+
+    <!-- 2. sloupec: Rychlá navigace -->
+    <div class="footer__col">
+      <h2 class="footer__heading">Navigace</h2>
+      <ul class="footer__list">
+        <li><a href="/#katalog" class="footer__link">Aktuální kolekce</a></li>
+        <li><a href="/o-znacce" class="footer__link">O značce POPDROP!</a></li>
+        <li><a href="/#faq" class="footer__link">Časté dotazy (FAQ)</a></li>
+        <li><a href="/produkt/kalhoty-black-white" class="footer__link">Drop týdne: BOOM!</a></li>
+      </ul>
+    </div>
+
+    <!-- 3. sloupec: Kontakt a sítě -->
+    <div class="footer__col">
+      <h2 class="footer__heading">Sleduj dropy</h2>
+      <ul class="footer__list">
+        <li><a href="https://www.instagram.com/reels/DO1oiLKkmIe/" target="_blank" rel="noopener noreferrer" class="footer__link">Instagram @popdrop.cz</a></li>
+        <li><a href="https://www.tiktok.com/@fireflo_edits/video/7626820901543136534" target="_blank" rel="noopener noreferrer" class="footer__link">TikTok @popdrop</a></li>
+        <li><a href="mailto:info@popdrop.cz" class="footer__link">info@popdrop.cz</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Spodní lišta s copyrightem -->
+  <div class="footer__bottom">
+    <div class="container footer__bottom-inner">
+      <p>© {aktualniRok} POPDROP! Streetwear. Všechna práva vyhrazena.</p>
+      <p>Školní projekt – Komponentový SSG Web</p>
+    </div>
+  </div>
+</footer>
