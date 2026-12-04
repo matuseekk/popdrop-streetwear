@@ -1,0 +1,98 @@
+@layer components {
+  .product-detail {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+    padding: var(--space-md);
+    margin-bottom: var(--space-xl);
+    background-color: var(--color-surface);
+    border: var(--border-thick);
+    box-shadow: var(--shadow-hard);
+  }
+
+  @media (min-width: 768px) {
+    .product-detail {
+      grid-template-columns: 1fr 1fr;
+      align-items: start;
+      padding: var(--space-lg);
+    }
+  }
+
+  .product-detail__gallery {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+  }
+
+  .product-detail__image {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border: var(--border-thick);
+    background-color: var(--color-bg);
+  }
+
+  .product-detail__secondary {
+    position: relative;
+  }
+
+  .product-detail__caption {
+    display: inline-block;
+    margin-top: var(--space-xs);
+    padding: 0.2rem 0.6rem;
+    font-family: var(--font-heading);
+    font-size: var(--text-sm);
+    text-transform: uppercase;
+    background-color: var(--color-secondary);
+    border: 2px solid var(--color-ink);
+  }
+
+  .product-detail__title {
+    font-size: var(--text-xl);
+    margin-block: var(--space-xs);
+  }
+
+  .product-detail__price {
+    display: inline-block;
+    padding: 0.2rem 0.6rem;
+    margin-bottom: var(--space-md);
+    font-family: var(--font-heading);
+    font-size: var(--text-lg);
+    color: var(--color-primary);
+    background-color: var(--color-bg);
+    border: 2px dashed var(--color-ink);
+  }
+
+  .product-detail__lead {
+    font-weight: 700;
+    margin-bottom: var(--space-sm);
+  }
+
+  .product-detail__desc {
+    margin-bottom: var(--space-md);
+    color: #262626;
+  }
+
+  .product-detail__specs {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+    margin-bottom: var(--space-md);
+    padding: var(--space-sm);
+    list-style: none;
+    background-color: var(--color-bg);
+    border: 2px solid var(--color-ink);
+  }
+
+
+  .product-detail__prekvapko {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 150px;
+    height: auto;
+    transform: scaleX(-1);
+    pointer-events: none;
+  }
+}

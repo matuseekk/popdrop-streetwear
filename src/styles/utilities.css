@@ -1,0 +1,14 @@
+@layer utilities {
+  .container {
+    width: min(1200px, 100% - 2rem);
+    margin-inline: auto;
+  }
+
+  .sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+  }
+}

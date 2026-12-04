@@ -11,6 +11,9 @@ export function getStaticPaths() {
 
 const { produkt } = Astro.props;
 const stitekModifikator = produkt.stitek === 'NOVINKA' ? 'product-card__badge--new' : 'product-card__badge--limit';
+
+import '../../styles/pages/ProductDetail.css';
+import '../../styles/components/ProductCard.css';
 ---
 
 <Layout title={produkt.nazev}>

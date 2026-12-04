@@ -1,0 +1,29 @@
+@layer tokens {
+  :root {
+    --color-bg: #FFFDF7;
+    --color-surface: #FFFFFF;
+    --color-ink: #111111;
+    --color-primary: #FF2A5F;
+    --color-secondary: #FFD600;
+    --color-accent: #00E5FF;
+
+    --font-heading: 'Impact', 'Arial Black', sans-serif;
+    --font-body: system-ui, -apple-system, sans-serif;
+
+    --text-sm: 0.875rem;
+    --text-base: 1rem;
+    --text-lg: 1.25rem;
+    --text-xl: 2rem;
+    --text-hero: clamp(2.5rem, 6vw, 4.5rem);
+
+    --space-xs: 0.5rem;
+    --space-sm: 1rem;
+    --space-md: 1.5rem;
+    --space-lg: 3rem;
+    --space-xl: 5rem;
+
+    --border-thick: 3px solid var(--color-ink);
+    --shadow-hard: 6px 6px 0px var(--color-ink);
+    --shadow-hard-hover: 2px 2px 0px var(--color-ink);
+  }
+}
